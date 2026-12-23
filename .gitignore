@@ -1,0 +1,16 @@
+*.csv
+*.json
+*.jsonl
+*.partial
+*.pdf
+*.png
+*.svg
+*.log
+*.aux
+*.out
+*.pyc
+__pycache__/
+.venv/
+.pytest_cache/
+.DS_Store
+SOURCES.md

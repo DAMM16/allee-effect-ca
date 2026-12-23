@@ -1,0 +1,7 @@
+# CPU analysis and plotting. Install requirements-gpu.txt for full simulations.
+numpy>=1.26
+pandas>=2.0
+matplotlib>=3.8
+scipy>=1.11
+sympy>=1.13
+gmpy2>=2.2
